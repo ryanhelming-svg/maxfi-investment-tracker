@@ -29,12 +29,14 @@ jobs:
         env:
           ALCHEMY_API_KEY: ${{ secrets.ALCHEMY_API_KEY }}
         run: python tracker.py
-      - name: Save updated reports
+        
       - name: Build MaxFi Dashboard
         if: steps.gate.outputs.run == 'true'
         run: |
           mkdir -p dashboard
           python build_dashboard.py
+
+      - name: Save updated reports
         if: steps.gate.outputs.run == 'true'
         run: |
           git config user.name "github-actions[bot]"
@@ -42,6 +44,6 @@ jobs:
           git add data/ dashboard/
 
           if ! git diff --cached --quiet; then
-            git commit -m "Update MaxFi transaction reports"
+            git commit -m "Update MaxFi reports and dashboard"
             git push
           fi
