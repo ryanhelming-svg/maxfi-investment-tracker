@@ -30,7 +30,7 @@ jobs:
           ALCHEMY_API_KEY: ${{ secrets.ALCHEMY_API_KEY }}
         run: python tracker.py
       - name: Save updated reports
-            - name: Build MaxFi Dashboard
+      - name: Build MaxFi Dashboard
         if: steps.gate.outputs.run == 'true'
         run: |
           mkdir -p dashboard
