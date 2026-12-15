@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-14T21:55:05.038496+00:00",
-  "maxfi_transfer_count": 1253,
+  "updated_utc": "2026-12-15T12:14:49.744556+00:00",
+  "maxfi_transfer_count": 1267,
   "source": "Alchemy Transfers API, Base mainnet",
   "classification": "Unclassified MaxFi receipt",
   "forecast": "OLS on completed months; descriptive, not guaranteed returns"
